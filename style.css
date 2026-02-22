@@ -1,0 +1,17 @@
+body {
+  background: #f7f9fc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-custom {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+footer {
+  background: #f1f3f6;
+}
